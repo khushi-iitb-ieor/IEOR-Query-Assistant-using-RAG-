@@ -1,0 +1,92 @@
+{
+  "ieor_overview": [
+    {"id": "q1", "question": "What is IEOR at IIT Bombay?", "expected_answer": "IEOR is an interdisciplinary program focused on applying scientific and engineering methods to complex systems."},
+    {"id": "q2", "question": "What type of education does IEOR provide?", "expected_answer": "IEOR provides a postgraduate education focused on operations research."},
+    {"id": "q3", "question": "In which sectors can IEOR graduates work?", "expected_answer": "IEOR graduates can work in analytics, manufacturing, finance, retail, healthcare, and service industries."},
+    {"id": "q4", "question": "What disciplines are included in IEOR applications?", "expected_answer": "IEOR applications involve disciplines such as engineering, mathematics, statistics, and management."},
+    {"id": "q5", "question": "What roles can IEOR students take after graduation?", "expected_answer": "Graduates can work as data analysts, operations managers, systems engineers, and contribute to research and development."},
+    {"id": "q6", "question": "What tools are used in IEOR education?", "expected_answer": "Optimization, probability, simulation, and data analytics are commonly used tools."},
+    {"id": "q7", "question": "What kind of problems does IEOR solve?", "expected_answer": "IEOR solves complex decision-making and optimization problems in systems."},
+    {"id": "q8", "question": "What makes IEOR interdisciplinary?", "expected_answer": "IEOR is interdisciplinary because it combines engineering, mathematics, statistics, and management to solve real-world problems."},
+    {"id": "q9", "question": "What skills do IEOR students develop?", "expected_answer": "Students develop analytical thinking, modeling, and decision-making skills in IEOR."},
+    {"id": "q10", "question": "What is the significance of IEOR being interdisciplinary?", "expected_answer": "IEOR being interdisciplinary allows solving complex real-world problems across domains using engineering, mathematics, statistics, and management."}
+  ],
+
+  "ieor_history": [
+    {"id": "q1", "question": "When was IEOR established at IIT Bombay?", "expected_answer": "IEOR was established in 1976."},
+    {"id": "q2", "question": "Which department was IEOR initially part of?", "expected_answer": "It was initially part of the Mechanical Engineering department."},
+    {"id": "q3", "question": "When was the PhD program introduced in IEOR?", "expected_answer": "The PhD program was introduced in 1984."},
+    {"id": "q4", "question": "What developments occurred around 1996 in IEOR?", "expected_answer": "Around 1996, IEOR experienced academic growth, restructuring, and expansion in research and coursework."},
+    {"id": "q5", "question": "What changes occurred in IEOR by 2006?", "expected_answer": "By 2006, IEOR expanded in academic programs, research activities, faculty strength, and curriculum."},
+    {"id": "q6", "question": "What infrastructure developments happened by 2016?", "expected_answer": "By 2016, IEOR saw major improvements in infrastructure, facilities, and research labs."},
+    {"id": "q7", "question": "What milestone occurred in 2023–24 for IEOR?", "expected_answer": "In 2023–24, IEOR expanded its academic programs and research activities further."},
+    {"id": "q8", "question": "How has student enrollment grown in IEOR?", "expected_answer": "IEOR has seen steady growth in student enrollment over the years due to program expansion."},
+    {"id": "q9", "question": "How did IEOR evolve over time?", "expected_answer": "IEOR evolved from being part of the Mechanical Engineering department to an independent department with its own research areas."},
+    {"id": "q10", "question": "What contributed to IEOR growth?", "expected_answer": "IEOR growth was driven by expansion in research, interdisciplinary focus, and demand for analytics and operations research."}
+  ],
+
+  "ieor_programs": [
+    {"id": "q1", "question": "What programs are offered by IEOR?", "expected_answer": "IEOR offers B.Tech, M.Tech, MSc, PhD, and an integrated MSc-PhD dual degree program."},
+    {"id": "q2", "question": "What is the duration of the M.Tech program?", "expected_answer": "The M.Tech program duration is typically two years."},
+    {"id": "q3", "question": "What is the duration of the MSc program?", "expected_answer": "The MSc program duration is typically two years."},
+    {"id": "q4", "question": "What is the structure of the MSc-PhD dual degree?", "expected_answer": "The MSc-PhD dual degree combines postgraduate coursework followed by transition into PhD research."},
+    {"id": "q5", "question": "What flexibility is provided in the B.Tech program?", "expected_answer": "The B.Tech program provides flexibility through electives and interdisciplinary learning."},
+    {"id": "q6", "question": "What is included in IEOR courses?", "expected_answer": "IEOR courses include core subjects and optional courses that help build diverse skill sets."},
+    {"id": "q7", "question": "What is the timetable structure in IEOR?", "expected_answer": "The timetable follows a semester-based structure with lectures, labs, and project work."},
+    {"id": "q8", "question": "What is IEOR B.Tech minor?", "expected_answer": "The IEOR B.Tech minor is a specialization available to students from other departments."},
+    {"id": "q9", "question": "What is the Alumni Endowment Award?", "expected_answer": "The Alumni Endowment Award recognizes academic excellence and supports academic activities of IEOR students."},
+    {"id": "q10", "question": "What is the structure of IEOR curriculum?", "expected_answer": "The IEOR curriculum includes theoretical foundations, practical applications, coursework, labs, and project-based learning."}
+  ],
+
+  "ieor_admission": [
+    {"id": "q1", "question": "What are admission pathways for PhD in IEOR?", "expected_answer": "Students can enter the PhD program through MSc, M.Tech, or other admission pathways with coursework and research components."},
+    {"id": "q2", "question": "What eligibility is required for PhD admission?", "expected_answer": "Eligibility for PhD admission requires strong academic performance such as a master's or bachelor's degree with good marks."},
+    {"id": "q3", "question": "Can MSc students transition to PhD?", "expected_answer": "MSc students can transition to the PhD program based on performance and meeting required criteria."},
+    {"id": "q4", "question": "What is required for MSc admission?", "expected_answer": "MSc admission requires meeting eligibility criteria such as a relevant academic background in engineering or related fields."},
+    {"id": "q5", "question": "What is required for M.Tech admission?", "expected_answer": "M.Tech admission requires performance in GATE, written tests, and interviews."},
+    {"id": "q6", "question": "What is required for B.Tech admission?", "expected_answer": "B.Tech admission is based on JEE rank and meeting minimum academic qualifications."},
+    {"id": "q7", "question": "Is there an integrated admission option?", "expected_answer": "Yes, integrated admission options exist, including MSc-PhD dual degree pathways."},
+    {"id": "q8", "question": "What criteria are used for admission selection?", "expected_answer": "Admission selection criteria include academic performance, GATE scores, and other category-specific requirements."},
+    {"id": "q9", "question": "Can students shift to PhD internally?", "expected_answer": "Students can shift to PhD internally based on performance and meeting eligibility criteria."},
+    {"id": "q10", "question": "What flexibility exists in admission pathways?", "expected_answer": "Admission pathways offer flexibility through multiple entry routes such as MSc, M.Tech, and dual degree programs."}
+  ],
+
+  "people_ieor": [
+    {"id": "q1", "question": "Who is the Head of IEOR department?", "expected_answer": "Prof. K. S. Mallikarjuna Rao."},
+    {"id": "q2", "question": "Who are faculty advisors in IEOR?", "expected_answer": "Faculty members act as mentors and guides for MSc and M.Tech students in IEOR."},
+    {"id": "q3", "question": "What role do faculty play in IEOR?", "expected_answer": "Faculty members teach courses and guide research projects in IEOR."},
+    {"id": "q4", "question": "What role do postdoctoral fellows have?", "expected_answer": "Postdoctoral fellows conduct research, assist in teaching, and contribute to academic activities."},
+    {"id": "q5", "question": "What role do staff members play?", "expected_answer": "Staff members support academic, administrative, and student-related operations."},
+    {"id": "q6", "question": "What role do students play in IEOR?", "expected_answer": "Students participate in coursework, research, and solving operational problems."},
+    {"id": "q7", "question": "Who are student representatives?", "expected_answer": "Student representatives represent student interests and communicate with faculty and administration."},
+    {"id": "q8", "question": "What role do alumni play?", "expected_answer": "Alumni contribute through industry engagement, support, and interaction with the department."},
+    {"id": "q9", "question": "Who receives IEOR awards?", "expected_answer": "IEOR awards are given to students, faculty, and researchers for academic excellence."},
+    {"id": "q10", "question": "What is the ISCP team?", "expected_answer": "The ISCP team helps new students transition by providing academic and peer support."}
+  ],
+
+  "faculty_research": [
+    {"id": "q1", "question": "What research areas does IEOR cover?", "expected_answer": "IEOR research covers operations research, data science, optimization, and analytics."},
+    {"id": "q2", "question": "What does Prof. K.S. Mallikarjuna Rao work on?", "expected_answer": "Prof. K. S. Mallikarjuna Rao works on stochastic control, game theory, and mathematical finance."},
+    {"id": "q3", "question": "What is Prof. Balamurugan’s research area?", "expected_answer": "Machine learning and data-driven optimization."},
+    {"id": "q4", "question": "What does Prof. Hemachandra specialize in?", "expected_answer": "Mathematical programming and combinatorial optimization."},
+    {"id": "q5", "question": "What are Prof. Rangaraj’s research areas?", "expected_answer": "Prof. Rangaraj works in operations research, supply chain management, and decision sciences."},
+    {"id": "q6", "question": "What does Prof. Jayendran Venkateswaran work on?", "expected_answer": "Prof. Jayendran Venkateswaran works on healthcare systems, simulation, and operations research applications."},
+    {"id": "q7", "question": "What is the focus of IEOR research?", "expected_answer": "The focus of IEOR research is solving real-world operational problems across industries."},
+    {"id": "q8", "question": "What role do visiting faculty play?", "expected_answer": "Visiting faculty contribute through interdisciplinary research, collaboration, and expertise from industry and academia."},
+    {"id": "q9", "question": "What role do guest lecturers play?", "expected_answer": "Guest lecturers provide industry insights, specialized knowledge, and practical exposure."},
+    {"id": "q10", "question": "What is the importance of research in IEOR?", "expected_answer": "Research in IEOR strengthens academic learning and aligns with industry applications."}
+  ],
+
+  "events_activities": [
+    {"id": "q1", "question": "What is IEOR Day?", "expected_answer": "IEOR Day is a departmental event celebrating activities and achievements of students, faculty, and alumni."},
+    {"id": "q2", "question": "What was the theme of IEOR Day 2026?", "expected_answer": "The theme of IEOR Day 2026 is not specified in the available information."},
+    {"id": "q3", "question": "What is the LSO Summer School?", "expected_answer": "The LSO Summer School is an academic initiative focused on optimization and learning."},
+    {"id": "q4", "question": "When was LSO Summer School 2025 conducted?", "expected_answer": "It was conducted during summer 2025."},
+    {"id": "q5", "question": "What happens during IEOR convocation?", "expected_answer": "During IEOR convocation, degrees are awarded and student achievements are recognized."},
+    {"id": "q6", "question": "What activities are conducted in IEOR?", "expected_answer": "IEOR conducts workshops, seminars, and academic events."},
+    {"id": "q7", "question": "What is the role of ISCP?", "expected_answer": "ISCP helps new students adapt to academic and campus life through guidance and peer support."},
+    {"id": "q8", "question": "What role do student councils play?", "expected_answer": "Student councils support academic activities and communication between students and faculty."},
+    {"id": "q9", "question": "What kind of academic events are held?", "expected_answer": "Academic events include workshops, discussions, and seminars for students."},
+    {"id": "q10", "question": "What is the importance of IEOR events?", "expected_answer": "IEOR events promote learning, collaboration, and community building."}
+  ]
+}

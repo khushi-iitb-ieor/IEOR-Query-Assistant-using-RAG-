@@ -1,0 +1,79 @@
+{
+  "msc_rules": [
+    {"id": "q1", "question": "What is the objective of the MSc program?", "expected_answer": "The objective of the MSc program is to build a strong foundation in analytical and quantitative methods used in operations research and train students in solving complex systems."},
+    {"id": "q2", "question": "What type of coursework is included in MSc?", "expected_answer": "The MSc program includes foundation (core) courses, advanced courses, and research work spread over multiple semesters with compulsory and elective components."},
+    {"id": "q3", "question": "What is the duration of the MSc program?", "expected_answer": "The MSc program duration is typically two years."},
+    {"id": "q4", "question": "What is the credit requirement in MSc?", "expected_answer": "The credit requirement in MSc varies depending on the qualification of the student."},
+    {"id": "q5", "question": "What role do projects play in MSc?", "expected_answer": "Projects in MSc provide practical exposure by allowing students to apply theoretical concepts to real-world problems, analyze them, and present findings."},
+    {"id": "q6", "question": "What subjects are covered in early MSc semesters?", "expected_answer": "Foundational subjects like optimization, probability, and statistics."},
+    {"id": "q7", "question": "What is required for MSc completion?", "expected_answer": "MSc completion requires successful completion of core courses, advanced courses, and research work in the program."},
+    {"id": "q8", "question": "What skills are developed in MSc?", "expected_answer": "MSc develops problem-solving skills."},
+    {"id": "q9", "question": "What evaluation system is used in MSc?", "expected_answer": "A credit-based evaluation system is used."},
+    {"id": "q10", "question": "What is required to transition from MSc to PhD?", "expected_answer": "Transition from MSc to PhD requires strong academic performance, meeting CPI criteria, and demonstrating research potential."}
+  ],
+
+  "msbyresearch_rules": [
+    {"id": "q1", "question": "What is the focus of MS by Research program?", "expected_answer": "The MS by Research program focuses primarily on research rather than coursework."},
+    {"id": "q2", "question": "What is required in MS by Research?", "expected_answer": "MS by Research requires students to conduct research under a supervisor and complete a thesis based on original work."},
+    {"id": "q3", "question": "What type of evaluation is used?", "expected_answer": "Evaluation includes quizzes, assignments, mid-semester exams, and end-semester exams."},
+    {"id": "q4", "question": "What role does research play?", "expected_answer": "Research plays a crucial role by requiring students to think independently and contribute to the field through their work."},
+    {"id": "q5", "question": "What skills are developed?", "expected_answer": "Students develop analytical, optimization, decision-making, and problem-solving skills along with the ability to work with data."},
+    {"id": "q6", "question": "Who guides MS by Research students?", "expected_answer": "Guidance for MS by Research students is not specified in the provided information."},
+    {"id": "q7", "question": "What is required for completion?", "expected_answer": "Completion requires maintaining CPI requirements and successfully completing program evaluations."},
+    {"id": "q8", "question": "What type of problems are addressed?", "expected_answer": "The program addresses practical problems in industry."},
+    {"id": "q9", "question": "What supports MS research work?", "expected_answer": "Support for MS research work is not clearly specified and may require verification from official sources."},
+    {"id": "q10", "question": "What is the outcome of MS by Research?", "expected_answer": "The MS by Research program provides a pathway to advanced research careers."}
+  ],
+
+  "mtech_rules": [
+    {"id": "q1", "question": "What is the structure of the M.Tech program?", "expected_answer": "The M.Tech program is structured with coursework in initial semesters followed by a thesis involving research or practical applications."},
+    {"id": "q2", "question": "What is the duration of the M.Tech program?", "expected_answer": "The duration is typically two years."},
+    {"id": "q3", "question": "What is required for M.Tech completion?", "expected_answer": "M.Tech completion requires completing required credits through coursework and thesis work."},
+    {"id": "q4", "question": "What is the role of thesis in M.Tech?", "expected_answer": "The M.Tech thesis allows students to explore topics in depth, apply theoretical concepts to real-world problems, and gain research experience."},
+    {"id": "q5", "question": "What flexibility exists in M.Tech?", "expected_answer": "The M.Tech program offers flexibility through elective courses and research work based on student interests."},
+    {"id": "q6", "question": "What type of courses are included?", "expected_answer": "Courses include lectures, labs, seminars, design courses, projects, and practical training."},
+    {"id": "q7", "question": "What is the credit requirement in M.Tech?", "expected_answer": "Students must complete a defined number of credits through coursework and thesis work."},
+    {"id": "q8", "question": "What skills are developed in M.Tech?", "expected_answer": "M.Tech develops advanced technical skills."},
+    {"id": "q9", "question": "What supports M.Tech learning?", "expected_answer": "M.Tech learning is supported through projects and a thesis component."},
+    {"id": "q10", "question": "What is emphasized in M.Tech electives?", "expected_answer": "M.Tech electives allow students to choose subjects based on their interests and career goals."}
+  ],
+
+  "phd_rules": [
+    {"id": "q1", "question": "What is required in the initial phase of PhD?", "expected_answer": "The initial phase of PhD requires completing prescribed course credits and passing qualifier requirements."},
+    {"id": "q2", "question": "What is the CPI requirement in PhD?", "expected_answer": "Students must maintain a minimum CPI of 7.0 to continue in the PhD program."},
+    {"id": "q3", "question": "What is the comprehensive exam?", "expected_answer": "The comprehensive exam assesses understanding of concepts and readiness for independent research."},
+    {"id": "q4", "question": "What happens after coursework in PhD?", "expected_answer": "After coursework, students progress to research work."},
+    {"id": "q5", "question": "What is the role of RPC?", "expected_answer": "The Research Progress Committee evaluates thesis progress."},
+    {"id": "q6", "question": "What is APS in PhD?", "expected_answer": "APS is an annual review of research progress conducted by the Research Progress Committee."},
+    {"id": "q7", "question": "What is required for PhD completion?", "expected_answer": "PhD completion requires completing coursework, thesis approval, and a viva voce examination."},
+    {"id": "q8", "question": "What skills are developed in PhD?", "expected_answer": "PhD develops research skills, writing skills, and critical thinking skills."},
+    {"id": "q9", "question": "What type of evaluation is used in PhD?", "expected_answer": "Evaluation includes the comprehensive exam."},
+    {"id": "q10", "question": "What ensures research quality in PhD?", "expected_answer": "Faculty supervision ensures research quality in PhD."}
+  ],
+
+  "punishment_rules": [
+    {"id": "q1", "question": "What happens if a student fails to maintain CPI?", "expected_answer": "It may affect continuation in the program."},
+    {"id": "q2", "question": "What is the consequence of poor academic performance?", "expected_answer": "Poor academic performance may lead to academic probation, repeating courses, or discontinuation from the program."},
+    {"id": "q3", "question": "What happens if coursework is not completed?", "expected_answer": "If coursework is not completed, the student may face probation or be dropped from the program."},
+    {"id": "q4", "question": "What happens if PhD milestones are not met?", "expected_answer": "Consequences of not meeting PhD milestones are not specified."},
+    {"id": "q5", "question": "What is the consequence of failing comprehensive exam?", "expected_answer": "Passing the comprehensive exam is necessary to proceed in the PhD program."},
+    {"id": "q6", "question": "What happens if research progress is unsatisfactory?", "expected_answer": "Unsatisfactory research progress may lead to feedback, corrective actions, or termination of the program."},
+    {"id": "q7", "question": "What happens if thesis is not submitted?", "expected_answer": "If the thesis is not submitted, graduation may be postponed."},
+    {"id": "q8", "question": "What happens if rules are violated?", "expected_answer": "Violating rules may result in penalties such as grade loss, suspension, or termination depending on severity."},
+    {"id": "q9", "question": "What ensures discipline in academic programs?", "expected_answer": "Discipline mechanisms are not clearly specified."},
+    {"id": "q10", "question": "What happens if students fail evaluation criteria?", "expected_answer": "Consequences of failing evaluation criteria are not clearly specified."}
+  ],
+
+  "medical_rules": [
+    {"id": "q1", "question": "What support is available for students during difficulties?", "expected_answer": "Students receive academic and personal support through ISCP mentors, coordinators, and student bodies."},
+    {"id": "q2", "question": "What happens if a student faces health issues?", "expected_answer": "Students facing health issues can avail medical benefits as per institute rules."},
+    {"id": "q3", "question": "What role does institute support play?", "expected_answer": "Institute support helps in decision-making and operational aspects across academic activities."},
+    {"id": "q4", "question": "What is expected during medical situations?", "expected_answer": "Students are required to register at the institute hospital with proper documentation for medical processes."},
+    {"id": "q5", "question": "How does institute help in student well-being?", "expected_answer": "Institute supports well-being through orientation programs, mentorship, and interactive activities."},
+    {"id": "q6", "question": "What happens if medical issues affect academics?", "expected_answer": "The impact of medical issues on academics is not specified."},
+    {"id": "q7", "question": "What is required for medical consideration?", "expected_answer": "Requirements for medical consideration are not clearly specified."},
+    {"id": "q8", "question": "What ensures student welfare?", "expected_answer": "Student welfare is supported through structured academic systems and learning environments."},
+    {"id": "q9", "question": "What type of environment supports students?", "expected_answer": "A supportive environment provides academic resources, infrastructure, and opportunities for collaboration."},
+    {"id": "q10", "question": "What role does campus infrastructure play?", "expected_answer": "Campus infrastructure supports academic work, collaboration, and a conducive learning environment."}
+  ]
+}
